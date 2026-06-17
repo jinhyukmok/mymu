@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleDisplayName</key>
+	<string>MyMu</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.jinhyukmok.mymu</string>
+	<key>CFBundleName</key>
+	<string>MyMu</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIRequiresFullScreen</key>
+	<false/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<!-- Background Audio -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>fetch</string>
+	</array>
+	<!-- Privacy descriptions -->
+	<key>NSAppleMusicUsageDescription</key>
+	<string>MyMu가 iPhone 음악 앱의 곡을 라이브러리로 가져오기 위해 접근이 필요합니다.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>MyMu uses your local network to connect to NAS and PC via SMB.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_smb._tcp</string>
+		<string>_webdav._tcp</string>
+	</array>
+	<!-- App Transport Security — allow local network HTTP for home NAS -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<!-- App Store 필수: 암호화 미사용 선언 (export compliance 자동 통과) -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<!-- 파일 공유 (Files 앱에서 다운로드 파일 접근) -->
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+</dict>
+</plist>
